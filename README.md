@@ -7,7 +7,7 @@
 
 <br/>
 
-[![Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-uniquebeautysalon.netlify.app-brightgreen?style=for-the-badge)](https://uniquebeautysalon.netlify.app)
+[![Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-uniquebeautysal0n.netlify.app-brightgreen?style=for-the-badge)](https://uniquebeautysal0n.netlify.app)
 &nbsp;
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 &nbsp;
@@ -39,7 +39,7 @@
 
 <div align="center">
 
-### 🔗 [uniquebeautysalon.netlify.app](https://uniquebeautysalon.netlify.app)
+### 🔗 [uniquebeautysalon.netlify.app](https://uniquebeautysal0n.netlify.app)
 
 </div>
 
